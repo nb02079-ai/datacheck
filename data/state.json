@@ -1760,6 +1760,26 @@
         "record_timezone": "Asia/Seoul",
         "record_date": "2026-11-29"
       }
+    },
+    {
+      "record_id": "demo-gold-xau-krw-2026-11-30",
+      "signal_id": "gold-xau-krw",
+      "record_date": "2026-11-30",
+      "normalized_value": 4873246,
+      "unit": "KRW/ozt",
+      "first_fetched_at": "2026-11-29T22:02:10.592Z",
+      "last_fetched_at": "2026-11-29T22:02:10.592Z",
+      "reading": {
+        "signal_id": "gold-xau-krw",
+        "normalized_value": 4873246,
+        "unit": "KRW/ozt",
+        "source_name": "goldprice.dev",
+        "source_url": "https://api.goldprice.dev/v1/spot/XAU-KRW-SPOT",
+        "source_time": "2026-11-27T22:08:00.643868+00:00",
+        "fetched_at": "2026-11-29T22:02:10.592Z",
+        "record_timezone": "Asia/Seoul",
+        "record_date": "2026-11-30"
+      }
     }
   ],
   "current_reading": {
@@ -1769,9 +1789,9 @@
     "source_name": "goldprice.dev",
     "source_url": "https://api.goldprice.dev/v1/spot/XAU-KRW-SPOT",
     "source_time": "2026-11-27T22:08:00.643868+00:00",
-    "fetched_at": "2026-11-28T22:02:11.103Z",
+    "fetched_at": "2026-11-29T22:02:10.592Z",
     "record_timezone": "Asia/Seoul",
-    "record_date": "2026-11-29"
+    "record_date": "2026-11-30"
   },
   "status": {
     "freshness": "fresh",
@@ -1786,12 +1806,12 @@
   },
   "last_run": {
     "fixture_id": null,
-    "virtual_now": "2026-11-28T22:02:11.103Z",
+    "virtual_now": "2026-11-29T22:02:10.592Z",
     "outcome": "success",
     "error_code": "none",
     "retry_after_seconds": null
   },
-  "sequence": 89,
+  "sequence": 90,
   "run_log": [
     {
       "record_date": "2026-09-03",
@@ -2405,6 +2425,13 @@
     {
       "record_date": "2026-11-29",
       "fetched_at": "2026-11-28T22:02:11.103Z",
+      "outcome": "success",
+      "error_code": "none",
+      "normalized_value": 4873246
+    },
+    {
+      "record_date": "2026-11-30",
+      "fetched_at": "2026-11-29T22:02:10.592Z",
       "outcome": "success",
       "error_code": "none",
       "normalized_value": 4873246
