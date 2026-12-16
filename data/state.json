@@ -2080,38 +2080,58 @@
         "record_timezone": "Asia/Seoul",
         "record_date": "2026-12-16"
       }
+    },
+    {
+      "record_id": "demo-gold-xau-krw-2026-12-17",
+      "signal_id": "gold-xau-krw",
+      "record_date": "2026-12-17",
+      "normalized_value": 4954206,
+      "unit": "KRW/ozt",
+      "first_fetched_at": "2026-12-16T22:30:28.717Z",
+      "last_fetched_at": "2026-12-16T22:30:28.717Z",
+      "reading": {
+        "signal_id": "gold-xau-krw",
+        "normalized_value": 4954206,
+        "unit": "KRW/ozt",
+        "source_name": "goldprice.dev",
+        "source_url": "https://api.goldprice.dev/v1/spot/XAU-KRW-SPOT",
+        "source_time": "2026-12-16T22:15:00.677078+00:00",
+        "fetched_at": "2026-12-16T22:30:28.717Z",
+        "record_timezone": "Asia/Seoul",
+        "record_date": "2026-12-17"
+      }
     }
   ],
   "current_reading": {
     "signal_id": "gold-xau-krw",
-    "normalized_value": 4969361,
+    "normalized_value": 4954206,
     "unit": "KRW/ozt",
     "source_name": "goldprice.dev",
     "source_url": "https://api.goldprice.dev/v1/spot/XAU-KRW-SPOT",
-    "source_time": "2026-12-16T07:02:00.592807+00:00",
-    "fetched_at": "2026-12-16T07:17:51.942Z",
+    "source_time": "2026-12-16T22:15:00.677078+00:00",
+    "fetched_at": "2026-12-16T22:30:28.717Z",
     "record_timezone": "Asia/Seoul",
-    "record_date": "2026-12-16"
+    "record_date": "2026-12-17"
   },
   "status": {
     "freshness": "fresh",
     "error_code": "none"
   },
-  "last_delta": 20021,
+  "last_delta": 15155,
   "last_comparison": {
     "state": "comparable",
-    "direction": "increase",
-    "magnitude": 20021,
+    "direction": "decrease",
+    "magnitude": 15155,
     "unit": "KRW/ozt"
   },
   "last_run": {
     "fixture_id": null,
-    "virtual_now": "2026-12-16T07:17:51.942Z",
+    "virtual_now": "2026-12-16T22:30:28.717Z",
     "outcome": "success",
     "error_code": "none",
     "retry_after_seconds": null
   },
-  "sequence": 105,
+  "sequence": 106,
   "run_log": [
     {
       "record_date": "2026-09-03",
@@ -2840,6 +2860,13 @@
       "outcome": "success",
       "error_code": "none",
       "normalized_value": 4969361
+    },
+    {
+      "record_date": "2026-12-17",
+      "fetched_at": "2026-12-16T22:30:28.717Z",
+      "outcome": "success",
+      "error_code": "none",
+      "normalized_value": 4954206
     }
   ]
 }
